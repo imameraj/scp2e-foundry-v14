@@ -1,0 +1,5 @@
+
+.scp2e-sheet{padding:10px}
+.sheet-header,.row{display:grid;grid-template-columns:repeat(3,1fr);gap:5px;margin-bottom:5px}
+.tabs{display:flex;gap:10px;margin:10px 0}
+textarea{width:100%;min-height:200px}

@@ -1,0 +1,19 @@
+{
+  "id": "scp2e-sheet",
+  "title": "SCP 2e Character Sheet",
+  "description": "Custom character sheet for SCP 2e on Foundry VTT v14.",
+  "version": "1.0.0",
+  "compatibility": {
+    "minimum": "14",
+    "verified": "14"
+  },
+  "authors": [{"name":"ChatGPT Generated"}],
+  "esmodules": ["scripts/scp2e-sheet.js"],
+  "styles": ["styles/scp2e-sheet.css"],
+  "languages": [{"lang":"en","name":"English","path":"lang/en.json"}],
+  "relationships": {
+    "systems": [{"id":"sandbox","type":"system"}]
+  },
+  "manifest": "",
+  "download": ""
+}

@@ -1,0 +1,53 @@
+
+<form class="scp2e-sheet">
+<header class="sheet-header">
+<input name="name" value="{{actor.name}}" placeholder="Character Name"/>
+<input name="system.player" value="{{system.player}}" placeholder="Player"/>
+<input name="system.title" value="{{system.title}}" placeholder="Title"/>
+<input name="system.age" value="{{system.age}}" placeholder="Age"/>
+<input name="system.personnelClass" value="{{system.personnelClass}}" placeholder="Personnel Class"/>
+<input name="system.securityLevel" value="{{system.securityLevel}}" placeholder="Security Level"/>
+</header>
+
+<nav class="tabs">
+<a class="item" data-tab="attributes">Attributes</a>
+<a class="item" data-tab="combat">Combat</a>
+<a class="item" data-tab="inventory">Inventory</a>
+<a class="item" data-tab="aspects">Aspects</a>
+</nav>
+
+<section class="content">
+<div class="tab" data-tab="attributes">
+<h2>Attributes</h2>
+{{#each system.attributes as |attr key|}}
+<div class="row">
+<label>{{key}}</label>
+<input type="number" name="system.attributes.{{key}}.value" value="{{attr.value}}"/>
+<input type="text" name="system.attributes.{{key}}.dice" value="{{attr.dice}}" placeholder="6,6,8"/>
+<button type="button" class="scp-roll" data-attr="attributes.{{key}}">Roll</button>
+</div>
+{{/each}}
+<h2>Skills</h2>
+<textarea name="system.skills">{{system.skills}}</textarea>
+</div>
+
+<div class="tab" data-tab="combat">
+<label>HP <input type="number" name="system.hp" value="{{system.hp}}"/></label>
+<label>Max HP <input type="number" name="system.maxHp" value="{{system.maxHp}}"/></label>
+<label>DR <input type="number" name="system.dr" value="{{system.dr}}"/></label>
+<textarea name="system.weapons" placeholder="Weapons table">{{system.weapons}}</textarea>
+</div>
+
+<div class="tab" data-tab="inventory">
+<textarea name="system.everydayCarry" placeholder="Everyday Carry">{{system.everydayCarry}}</textarea>
+<textarea name="system.storage" placeholder="Storage">{{system.storage}}</textarea>
+<textarea name="system.notes" placeholder="Notes">{{system.notes}}</textarea>
+</div>
+
+<div class="tab" data-tab="aspects">
+<textarea name="system.power">{{system.power}}</textarea>
+<textarea name="system.talent">{{system.talent}}</textarea>
+<textarea name="system.history">{{system.history}}</textarea>
+</div>
+</section>
+</form>
